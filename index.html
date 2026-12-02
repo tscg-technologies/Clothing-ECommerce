@@ -1,0 +1,1157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="E-commerce — A curated online fashion boutique featuring men's clothing, women's clothing, ethnic wear, casual outfits, western wear, and fashion accessories.">
+  <title>E-commerce</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Promotional Announcement Bar -->
+  <div class="announcement-bar" role="region" aria-label="Promotional announcement">
+    <p class="announcement-text">
+      Discover Your Style &ndash; Explore Our Latest Collection.
+    </p>
+  </div>
+
+  <!-- Sticky Header & Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <button
+        type="button"
+        class="icon-btn mobile-menu-toggle"
+        id="mobile-menu-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-nav-drawer"
+      >
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 6h18M3 12h18M3 18h18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+      </button>
+
+      <a href="#home" class="brand-logo" aria-label="E-commerce home">E-commerce</a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="#home" class="nav-link">Home</a>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="#collections" class="nav-link" aria-haspopup="true" aria-expanded="false">
+              Men
+              <svg class="chevron-icon" viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <ul class="dropdown-menu" aria-label="Men's clothing categories">
+              <li><a href="#trending" class="dropdown-link" data-filter-category="Men's Clothing">Men's Clothing</a></li>
+              <li><a href="#trending" class="dropdown-link" data-filter-category="Men's Clothing" data-search-term="Shirt">Cotton Shirts &amp; Tees</a></li>
+              <li><a href="#trending" class="dropdown-link" data-filter-category="Men's Clothing" data-search-term="Denim">Denim &amp; Chinos</a></li>
+              <li><a href="#trending" class="dropdown-link" data-filter-category="Western Wear">Outerwear &amp; Jackets</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="#collections" class="nav-link" aria-haspopup="true" aria-expanded="false">
+              Women
+              <svg class="chevron-icon" viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <ul class="dropdown-menu" aria-label="Women's clothing categories">
+              <li><a href="#trending" class="dropdown-link" data-filter-category="Women's Clothing">Women's Clothing</a></li>
+              <li><a href="#trending" class="dropdown-link" data-filter-category="Women's Clothing" data-search-term="Dress">Floral &amp; Midi Dresses</a></li>
+              <li><a href="#trending" class="dropdown-link" data-filter-category="Ethnic Wear">Ethnic &amp; Traditional Wear</a></li>
+              <li><a href="#trending" class="dropdown-link" data-filter-category="Casual Wear">Casual Tops &amp; Layers</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="#trending" class="nav-link" aria-haspopup="true" aria-expanded="false">
+              Collections
+              <svg class="chevron-icon" viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <ul class="dropdown-menu" aria-label="All collections">
+              <li><a href="#trending" class="dropdown-link" data-filter-category="all">All Collections</a></li>
+              <li><a href="#new-arrivals" class="dropdown-link">New Arrivals</a></li>
+              <li><a href="#best-sellers" class="dropdown-link">Best Sellers</a></li>
+              <li><a href="#trending" class="dropdown-link" data-filter-category="Ethnic Wear">Ethnic Wear</a></li>
+              <li><a href="#trending" class="dropdown-link" data-filter-category="Casual Wear">Casual Wear</a></li>
+              <li><a href="#trending" class="dropdown-link" data-filter-category="Western Wear">Western Wear</a></li>
+              <li><a href="#trending" class="dropdown-link" data-filter-category="Accessories">Accessories</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="#contact" class="nav-link">Contact</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="header-search-toggle"
+          aria-label="Toggle product search"
+          aria-expanded="false"
+          aria-controls="header-search-bar"
+        >
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.8" />
+            <path d="M20 20l-3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn"
+          id="account-open-btn"
+          aria-label="Open demo account"
+        >
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.8" />
+            <path d="M4 20c1.8-3.6 4.7-5 8-5s6.2 1.4 8 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn badge-btn"
+          id="wishlist-open-btn"
+          aria-label="Open wishlist"
+        >
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 20.4s-7-4.4-9.2-8.5C1.2 9 2.7 5.5 6.2 4.8c2-.4 4 .5 5.8 2.4 1.8-1.9 3.8-2.8 5.8-2.4 3.5.7 5 4.2 3.4 7.1C19 16 12 20.4 12 20.4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+          </svg>
+          <span class="action-badge" id="wishlist-count" aria-live="polite">0</span>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn badge-btn"
+          id="cart-open-btn"
+          aria-label="Open shopping cart"
+        >
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 7h12l1.2 12.5a1 1 0 0 1-1 1.1H5.8a1 1 0 0 1-1-1.1L6 7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+            <path d="M9 7V6a3 3 0 0 1 6 0v1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+          <span class="action-badge" id="cart-count" aria-live="polite">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Expandable Header Search Bar -->
+    <div class="header-search-bar" id="header-search-bar" hidden>
+      <div class="container header-search-inner">
+        <form class="header-search-form" id="header-search-form" role="search">
+          <label for="header-search-input" class="sr-only">Search clothing and accessories</label>
+          <input
+            type="search"
+            id="header-search-input"
+            class="search-input"
+            placeholder="Search shirts, dresses, kurtas, denim, accessories..."
+            autocomplete="off"
+          >
+          <button type="submit" class="btn btn-primary btn-sm">Search</button>
+          <button type="button" class="icon-btn" id="header-search-close" aria-label="Close search bar">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="drawer-backdrop" id="mobile-nav-backdrop" hidden></div>
+  <aside
+    class="mobile-drawer"
+    id="mobile-nav-drawer"
+    aria-label="Mobile navigation"
+    aria-hidden="true"
+  >
+    <div class="mobile-drawer-header">
+      <span class="brand-logo">E-commerce</span>
+      <button type="button" class="icon-btn" id="mobile-menu-close" aria-label="Close navigation menu">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-drawer-body">
+      <form class="mobile-search-form" id="mobile-search-form" role="search">
+        <label for="mobile-search-input" class="sr-only">Search catalog</label>
+        <input
+          type="search"
+          id="mobile-search-input"
+          class="search-input"
+          placeholder="Search products..."
+          autocomplete="off"
+        >
+        <button type="submit" class="btn btn-primary btn-sm">Go</button>
+      </form>
+
+      <nav aria-label="Mobile categories">
+        <ul class="mobile-nav-list">
+          <li><a href="#home" class="mobile-nav-link">Home</a></li>
+          <li class="mobile-accordion">
+            <button type="button" class="mobile-accordion-trigger" aria-expanded="false">
+              <span>Men</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <ul class="mobile-submenu" hidden>
+              <li><a href="#trending" class="mobile-sublink" data-filter-category="Men's Clothing">Men's Clothing</a></li>
+              <li><a href="#trending" class="mobile-sublink" data-filter-category="Men's Clothing" data-search-term="Shirt">Cotton Shirts &amp; Tees</a></li>
+              <li><a href="#trending" class="mobile-sublink" data-filter-category="Men's Clothing" data-search-term="Denim">Denim &amp; Chinos</a></li>
+              <li><a href="#trending" class="mobile-sublink" data-filter-category="Western Wear">Outerwear &amp; Jackets</a></li>
+            </ul>
+          </li>
+          <li class="mobile-accordion">
+            <button type="button" class="mobile-accordion-trigger" aria-expanded="false">
+              <span>Women</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <ul class="mobile-submenu" hidden>
+              <li><a href="#trending" class="mobile-sublink" data-filter-category="Women's Clothing">Women's Clothing</a></li>
+              <li><a href="#trending" class="mobile-sublink" data-filter-category="Women's Clothing" data-search-term="Dress">Floral &amp; Midi Dresses</a></li>
+              <li><a href="#trending" class="mobile-sublink" data-filter-category="Ethnic Wear">Ethnic &amp; Traditional Wear</a></li>
+              <li><a href="#trending" class="mobile-sublink" data-filter-category="Casual Wear">Casual Tops &amp; Layers</a></li>
+            </ul>
+          </li>
+          <li class="mobile-accordion">
+            <button type="button" class="mobile-accordion-trigger" aria-expanded="false">
+              <span>Collections</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <ul class="mobile-submenu" hidden>
+              <li><a href="#trending" class="mobile-sublink" data-filter-category="all">All Collections</a></li>
+              <li><a href="#new-arrivals" class="mobile-sublink">New Arrivals</a></li>
+              <li><a href="#best-sellers" class="mobile-sublink">Best Sellers</a></li>
+              <li><a href="#trending" class="mobile-sublink" data-filter-category="Ethnic Wear">Ethnic Wear</a></li>
+              <li><a href="#trending" class="mobile-sublink" data-filter-category="Casual Wear">Casual Wear</a></li>
+              <li><a href="#trending" class="mobile-sublink" data-filter-category="Western Wear">Western Wear</a></li>
+              <li><a href="#trending" class="mobile-sublink" data-filter-category="Accessories">Accessories</a></li>
+            </ul>
+          </li>
+          <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="mobile-drawer-footer">
+        <button type="button" class="btn btn-secondary btn-full" id="mobile-wishlist-btn">
+          Wishlist (<span id="mobile-wishlist-count">0</span>)
+        </button>
+        <button type="button" class="btn btn-primary btn-full" id="mobile-cart-btn">
+          Shopping Cart (<span id="mobile-cart-count">0</span>)
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <!-- Section 01 – Hero Banner -->
+    <section class="hero-section" id="home" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">Curated Boutique &bull; Portfolio Demo</span>
+          <h1 id="hero-heading" class="hero-title">Style That Speaks. Fashion That Defines You.</h1>
+          <p class="hero-subtitle">
+            Discover thoughtfully curated fashion collections designed to bring confidence, comfort, and personality to every occasion.
+          </p>
+          <div class="hero-actions">
+            <a href="#trending" class="btn btn-primary" data-filter-category="Men's Clothing">Shop Men</a>
+            <a href="#trending" class="btn btn-outline" data-filter-category="Women's Clothing">Shop Women</a>
+          </div>
+          <div class="hero-highlights" aria-label="Store highlights">
+            <div class="highlight-item">
+              <span class="highlight-value">6</span>
+              <span class="highlight-label">Curated Categories</span>
+            </div>
+            <div class="highlight-divider" aria-hidden="true"></div>
+            <div class="highlight-item">
+              <span class="highlight-value">14+</span>
+              <span class="highlight-label">Editorial Demo Pieces</span>
+            </div>
+            <div class="highlight-divider" aria-hidden="true"></div>
+            <div class="highlight-item">
+              <span class="highlight-value">Demo</span>
+              <span class="highlight-label">Interactive Shopping</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="media-frame media-hero" data-placeholder-label="Editorial Fashion Collection">
+            <img
+              src="assets/images/hero-fashion-collection.webp"
+              alt="Contemporary fashion editorial lookbook featuring models in warm peach dress and chocolate brown overshirt"
+              width="1376"
+              height="768"
+            >
+            <div class="media-fallback" aria-hidden="true">
+              <span class="media-fallback-tag">E-commerce Lookbook</span>
+              <span class="media-fallback-title">Contemporary Fashion Collection</span>
+            </div>
+          </div>
+          <div class="hero-caption-card">
+            <span class="floating-kicker">Season 2026 Edit</span>
+            <p class="floating-caption">Breathable cottons, artisanal weaves &amp; tailored silhouettes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 02 – Shop by Category -->
+    <section class="section section-surface" id="collections" aria-labelledby="categories-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Browse Collections</span>
+          <h2 id="categories-heading" class="section-title">Explore Our Collections.</h2>
+          <p class="section-lead">Thoughtfully organized wardrobe staples across tailored, casual, ethnic, and accessory edits.</p>
+        </div>
+
+        <div class="category-grid">
+          <article class="category-card">
+            <a href="#trending" class="category-card-link" data-filter-category="Men's Clothing">
+              <div class="media-frame media-category" data-placeholder-label="Men's Clothing">
+                <img
+                  src="assets/images/category-men.webp"
+                  alt="Men's Clothing editorial collection featuring chocolate blazer and cream trousers"
+                  loading="lazy"
+                  width="1376"
+                  height="768"
+                >
+                <div class="media-fallback" aria-hidden="true">
+                  <span class="media-fallback-tag">Collection 01</span>
+                  <span class="media-fallback-title">Men's Clothing</span>
+                </div>
+              </div>
+              <div class="category-card-body">
+                <h3 class="category-title">Men's Clothing</h3>
+                <span class="category-cta">Shop Now &rarr;</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="category-card">
+            <a href="#trending" class="category-card-link" data-filter-category="Women's Clothing">
+              <div class="media-frame media-category" data-placeholder-label="Women's Clothing">
+                <img
+                  src="assets/images/category-women.webp"
+                  alt="Women's Clothing editorial collection featuring warm peach blouse and mocha trousers"
+                  loading="lazy"
+                  width="1376"
+                  height="768"
+                >
+                <div class="media-fallback" aria-hidden="true">
+                  <span class="media-fallback-tag">Collection 02</span>
+                  <span class="media-fallback-title">Women's Clothing</span>
+                </div>
+              </div>
+              <div class="category-card-body">
+                <h3 class="category-title">Women's Clothing</h3>
+                <span class="category-cta">Shop Now &rarr;</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="category-card">
+            <a href="#trending" class="category-card-link" data-filter-category="Ethnic Wear">
+              <div class="media-frame media-category" data-placeholder-label="Ethnic Wear">
+                <img
+                  src="assets/images/category-ethnic.webp"
+                  alt="Ethnic Wear editorial collection featuring ivory and terracotta kurta ensemble"
+                  loading="lazy"
+                  width="1376"
+                  height="768"
+                >
+                <div class="media-fallback" aria-hidden="true">
+                  <span class="media-fallback-tag">Collection 03</span>
+                  <span class="media-fallback-title">Ethnic Wear</span>
+                </div>
+              </div>
+              <div class="category-card-body">
+                <h3 class="category-title">Ethnic Wear</h3>
+                <span class="category-cta">Shop Now &rarr;</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="category-card">
+            <a href="#trending" class="category-card-link" data-filter-category="Casual Wear">
+              <div class="media-frame media-category" data-placeholder-label="Casual Wear">
+                <img
+                  src="assets/images/category-casual.webp"
+                  alt="Casual Wear editorial collection featuring relaxed cotton essentials"
+                  loading="lazy"
+                  width="1376"
+                  height="768"
+                >
+                <div class="media-fallback" aria-hidden="true">
+                  <span class="media-fallback-tag">Collection 04</span>
+                  <span class="media-fallback-title">Casual Wear</span>
+                </div>
+              </div>
+              <div class="category-card-body">
+                <h3 class="category-title">Casual Wear</h3>
+                <span class="category-cta">Shop Now &rarr;</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="category-card">
+            <a href="#trending" class="category-card-link" data-filter-category="Western Wear">
+              <div class="media-frame media-category" data-placeholder-label="Western Wear">
+                <img
+                  src="assets/images/category-western.webp"
+                  alt="Western Wear editorial collection featuring structured chocolate jacket"
+                  loading="lazy"
+                  width="1376"
+                  height="768"
+                >
+                <div class="media-fallback" aria-hidden="true">
+                  <span class="media-fallback-tag">Collection 05</span>
+                  <span class="media-fallback-title">Western Wear</span>
+                </div>
+              </div>
+              <div class="category-card-body">
+                <h3 class="category-title">Western Wear</h3>
+                <span class="category-cta">Shop Now &rarr;</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="category-card">
+            <a href="#trending" class="category-card-link" data-filter-category="Accessories">
+              <div class="media-frame media-category" data-placeholder-label="Accessories">
+                <img
+                  src="assets/images/category-accessories.webp"
+                  alt="Fashion Accessories editorial featuring chocolate leather tote, silk scarf, and sunglasses"
+                  loading="lazy"
+                  width="1376"
+                  height="768"
+                >
+                <div class="media-fallback" aria-hidden="true">
+                  <span class="media-fallback-tag">Collection 06</span>
+                  <span class="media-fallback-title">Accessories</span>
+                </div>
+              </div>
+              <div class="category-card-body">
+                <h3 class="category-title">Accessories</h3>
+                <span class="category-cta">Shop Now &rarr;</span>
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 03 – Trending Products (with Interactive Filter, Search & Price Sorting) -->
+    <section class="section" id="trending" aria-labelledby="trending-heading">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <span class="eyebrow">Curated Edit &bull; Fictional Demo Data</span>
+            <h2 id="trending-heading" class="section-title">Trending This Season.</h2>
+          </div>
+          <p class="catalog-status" id="catalog-status" aria-live="polite">
+            Showing 8 trending demo products
+          </p>
+        </div>
+
+        <!-- Interactive Catalog Toolbar -->
+        <div class="catalog-toolbar" role="region" aria-label="Product filtering and sorting">
+          <div class="filter-pills" id="category-filter-pills" role="group" aria-label="Filter by category">
+            <button type="button" class="filter-pill is-active" data-category="all">Trending</button>
+            <button type="button" class="filter-pill" data-category="all-catalog">All Products</button>
+            <button type="button" class="filter-pill" data-category="Men's Clothing">Men's Clothing</button>
+            <button type="button" class="filter-pill" data-category="Women's Clothing">Women's Clothing</button>
+            <button type="button" class="filter-pill" data-category="Ethnic Wear">Ethnic Wear</button>
+            <button type="button" class="filter-pill" data-category="Casual Wear">Casual Wear</button>
+            <button type="button" class="filter-pill" data-category="Western Wear">Western Wear</button>
+            <button type="button" class="filter-pill" data-category="Accessories">Accessories</button>
+          </div>
+
+          <div class="toolbar-controls">
+            <div class="inline-search">
+              <label for="catalog-search-input" class="sr-only">Filter products by keyword</label>
+              <input
+                type="search"
+                id="catalog-search-input"
+                class="search-input"
+                placeholder="Filter by name or style..."
+                autocomplete="off"
+              >
+            </div>
+
+            <div class="sort-control">
+              <label for="catalog-sort-select" class="sr-only">Sort products</label>
+              <select id="catalog-sort-select" class="select-input">
+                <option value="featured">Sort: Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="rating-desc">Rating: High to Low</option>
+              </select>
+            </div>
+
+            <button type="button" class="btn btn-secondary btn-sm" id="reset-filters-btn" hidden>
+              Reset
+            </button>
+          </div>
+        </div>
+
+        <!-- Trending / Filtered Product Grid -->
+        <div class="product-grid" id="trending-grid">
+          <!-- Populated cleanly via script.js with accessible fallback content -->
+          <noscript>
+            <p>Enable JavaScript to browse and filter the interactive demo catalog.</p>
+          </noscript>
+        </div>
+
+        <div class="empty-state" id="catalog-empty-state" hidden>
+          <h3>No matching items found</h3>
+          <p>Try clearing your search keyword or switching to another fashion category.</p>
+          <button type="button" class="btn btn-primary" id="empty-reset-btn">View Trending Products</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 04 – New Arrivals -->
+    <section class="section section-surface" id="new-arrivals" aria-labelledby="new-arrivals-heading">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <span class="eyebrow">Just Landed</span>
+            <h2 id="new-arrivals-heading" class="section-title">Fresh Looks. New Arrivals.</h2>
+            <p class="section-lead">Six new seasonal additions crafted in warm earthy palettes.</p>
+          </div>
+          <button type="button" class="btn btn-outline" id="view-all-products-btn">
+            View All Products
+          </button>
+        </div>
+
+        <div class="product-grid product-grid-3" id="new-arrivals-grid"></div>
+      </div>
+    </section>
+
+    <!-- Section 05 – Promotional Banner -->
+    <section class="section promo-section" aria-labelledby="promo-heading">
+      <div class="container">
+        <div class="promo-banner">
+          <div class="promo-content">
+            <span class="eyebrow">Seasonal Capsule</span>
+            <h2 id="promo-heading" class="promo-title">Refresh Your Wardrobe.</h2>
+            <p class="promo-text">
+              Find your next favorite outfit from our latest fashion collection.
+            </p>
+            <a href="#trending" class="btn btn-primary" data-filter-category="all-catalog">Explore Collection</a>
+          </div>
+          <div class="promo-media">
+            <div class="media-frame media-promo" data-placeholder-label="Refresh Your Wardrobe">
+              <img
+                src="assets/images/fashion-promo-banner.webp"
+                alt="Curated seasonal wardrobe rack showcasing warm earthy fashion pieces"
+                loading="lazy"
+                width="1376"
+                height="768"
+              >
+              <div class="media-fallback" aria-hidden="true">
+                <span class="media-fallback-tag">Capsule Collection</span>
+                <span class="media-fallback-title">Refresh Your Wardrobe</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 06 – Best Sellers -->
+    <section class="section" id="best-sellers" aria-labelledby="best-sellers-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Most Loved Demo Picks</span>
+          <h2 id="best-sellers-heading" class="section-title">Best Sellers.</h2>
+          <p class="section-lead">Customer-favorite silhouettes across everyday shirts, dresses, ethnic sets, and outerwear.</p>
+        </div>
+
+        <div class="product-grid product-grid-3" id="best-sellers-grid"></div>
+      </div>
+    </section>
+
+    <!-- Section 07 – Why Shop With Us? -->
+    <section class="section section-surface" id="why-us" aria-labelledby="why-us-heading">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="eyebrow">The E-commerce Experience</span>
+          <h2 id="why-us-heading" class="section-title">Why Shop With Us?</h2>
+        </div>
+
+        <div class="benefits-grid">
+          <article class="benefit-card">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24">
+                <path d="M12 3l2.6 5.3 5.9.8-4.2 4.1 1 5.8-5.3-2.8L6.7 19l1-5.8L3.5 9.1l5.9-.8L12 3z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="benefit-title">Carefully Curated Collections</h3>
+            <p class="benefit-text">Every garment edit balances refined tailoring, warm tones, and versatile day-to-evening comfort.</p>
+          </article>
+
+          <article class="benefit-card">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24">
+                <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="benefit-title">Easy Shopping Experience</h3>
+            <p class="benefit-text">Filter effortlessly by category, sort by price, preview details, and manage your cart in one click.</p>
+          </article>
+
+          <article class="benefit-card">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24">
+                <rect x="4" y="4" width="7" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.7" />
+                <rect x="13" y="4" width="7" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.7" />
+                <rect x="4" y="13" width="7" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.7" />
+                <rect x="13" y="13" width="7" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.7" />
+              </svg>
+            </div>
+            <h3 class="benefit-title">Multiple Fashion Categories</h3>
+            <p class="benefit-text">Browse men's wear, women's wear, ethnic ensembles, casual essentials, western pieces, and accessories.</p>
+          </article>
+
+          <article class="benefit-card">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24">
+                <path d="M21 12a8.5 8.5 0 0 1-8.5 8.5c-1.5 0-2.9-.4-4.1-1L3 21l1.5-5.4A8.5 8.5 0 1 1 21 12z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="benefit-title">Customer-Friendly Support</h3>
+            <p class="benefit-text">Clear size notes, accessible wishlist tools, and straightforward demo support guidance.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 08 – Customer Testimonials -->
+    <section class="section" id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="eyebrow">Illustrative Demo Reviews</span>
+          <h2 id="testimonials-heading" class="section-title">What Our Shoppers Say.</h2>
+          <p class="section-lead">Fictional portfolio demonstration testimonials illustrating storefront feedback.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote class="testimonial-quote">
+              &ldquo;The warm neutral palette and clean layout made browsing ethnic sets and everyday shirts genuinely enjoyable. Quick-view sizing is super intuitive.&rdquo;
+            </blockquote>
+            <div class="testimonial-author">
+              <span class="author-avatar" aria-hidden="true">AM</span>
+              <div>
+                <p class="author-name">Aarav Mehta (Demo)</p>
+                <p class="author-meta">Classic Cotton Shirt &bull; Hyderabad</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote class="testimonial-quote">
+              &ldquo;Love how easy it is to save floral dresses and casual tops to the wishlist while comparing prices. Everything feels calm and boutique-inspired.&rdquo;
+            </blockquote>
+            <div class="testimonial-author">
+              <span class="author-avatar" aria-hidden="true">NS</span>
+              <div>
+                <p class="author-name">Nandini Sharma (Demo)</p>
+                <p class="author-meta">Women's Floral Dress &bull; Bengaluru</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="testimonial-stars" aria-label="4.5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <blockquote class="testimonial-quote">
+              &ldquo;Filtering between Western Wear and Ethnic Wear takes a single click, and the slide-over cart updates totals immediately without leaving the page.&rdquo;
+            </blockquote>
+            <div class="testimonial-author">
+              <span class="author-avatar" aria-hidden="true">RK</span>
+              <div>
+                <p class="author-name">Rohan Kapoor (Demo)</p>
+                <p class="author-meta">Everyday Fashion Jacket &bull; Pune</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 09 – Newsletter Subscription -->
+    <section class="section newsletter-section" id="newsletter" aria-labelledby="newsletter-heading">
+      <div class="container">
+        <div class="newsletter-box">
+          <div class="newsletter-copy">
+            <span class="eyebrow">Journal &amp; Seasonal Edits</span>
+            <h2 id="newsletter-heading" class="section-title">Stay Updated With the Latest Trends.</h2>
+            <p class="newsletter-note">
+              Receive fictional lookbook previews and seasonal style notes. Front-end demonstration only &mdash; no external mailing list is connected.
+            </p>
+          </div>
+          <form class="newsletter-form" id="newsletter-form" novalidate>
+            <div class="newsletter-input-row">
+              <label for="newsletter-email" class="sr-only">Email address</label>
+              <input
+                type="email"
+                id="newsletter-email"
+                name="email"
+                class="form-input"
+                placeholder="Enter your email address"
+                required
+              >
+              <button type="submit" class="btn btn-primary">Subscribe</button>
+            </div>
+            <p class="form-feedback" id="newsletter-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 10 – Frequently Asked Questions -->
+    <section class="section section-surface" id="faq" aria-labelledby="faq-heading">
+      <div class="container container-narrow">
+        <div class="section-header text-center">
+          <span class="eyebrow">Store Guide</span>
+          <h2 id="faq-heading" class="section-title">Frequently Asked Questions.</h2>
+          <p class="section-lead">All shopping, wishlist, cart, and checkout actions on E-commerce are front-end demonstrations.</p>
+        </div>
+
+        <div class="faq-list" id="faq-list">
+          <div class="faq-item">
+            <h3 class="faq-question-heading">
+              <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-panel-1" id="faq-btn-1">
+                <span>How can I place an order?</span>
+                <span class="faq-icon" aria-hidden="true">&minus;</span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
+              <p>
+                Add any item to your cart using the <strong>Add to Cart</strong> button or from the Quick View modal, open the Shopping Cart drawer from the top navigation bar, and click <strong>Proceed to Demo Checkout</strong>. Please note that checkout is a front-end demonstration only and no real order is placed.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-question-heading">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2" id="faq-btn-2">
+                <span>What clothing categories are available?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2" hidden>
+              <p>
+                E-commerce showcases six curated demo categories: Men's Clothing, Women's Clothing, Ethnic Wear, Casual Wear, Western Wear, and Fashion Accessories.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-question-heading">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3" id="faq-btn-3">
+                <span>Can I add products to my wishlist?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3" hidden>
+              <p>
+                Yes. Click the heart icon on any product card or inside the product quick-view modal to toggle an item in your wishlist. You can review saved pieces anytime via the Wishlist icon in the header and move them directly to your cart.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-question-heading">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4" id="faq-btn-4">
+                <span>How can I check my cart?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4" hidden>
+              <p>
+                Click the shopping bag icon at the top right of the header (which displays your live item count) to open the slide-over cart sidebar. From there you can adjust quantities, remove items, and see the automatically updated total.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-question-heading">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-5" id="faq-btn-5">
+                <span>Is online payment available?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-5" role="region" aria-labelledby="faq-btn-5" hidden>
+              <p>
+                No. This website is a portfolio and presentation demonstration. Checkout and payment features are strictly front-end demonstrations only &mdash; no payment gateways are integrated, and no financial or card details are collected.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-question-heading">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-6" id="faq-btn-6">
+                <span>How can I contact customer support?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-6" role="region" aria-labelledby="faq-btn-6" hidden>
+              <p>
+                Use the Contact section below to try the interactive front-end demonstration form, or reference the fictional demo support contact details: +91 99999 00000 and support@ecommerce.example.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 11 – Contact Section -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <span class="eyebrow">Get In Touch</span>
+            <h2 id="contact-heading" class="section-title">Contact Us.</h2>
+            <p class="section-lead">
+              Have questions about our seasonal edits or portfolio showcase? Reach out using the demonstration form.
+            </p>
+
+            <div class="demo-notice" role="note">
+              <strong>Demo Notice:</strong> This contact form is a front-end demonstration only. Submissions are validated locally in your browser and are not sent to a server.
+            </div>
+
+            <dl class="contact-details">
+              <div class="contact-detail-row">
+                <dt>Phone</dt>
+                <dd><a href="tel:+919999900000">+91 99999 00000</a></dd>
+              </div>
+              <div class="contact-detail-row">
+                <dt>Email</dt>
+                <dd><a href="mailto:support@ecommerce.example">support@ecommerce.example</a></dd>
+              </div>
+              <div class="contact-detail-row">
+                <dt>Address</dt>
+                <dd>Plot 00, Demo Fashion Avenue, Hyderabad, India.</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="contact-form-card">
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="contact-name" class="form-label">Full Name</label>
+                  <input type="text" id="contact-name" name="name" class="form-input" placeholder="Your full name" required>
+                </div>
+                <div class="form-group">
+                  <label for="contact-email" class="form-label">Email</label>
+                  <input type="email" id="contact-email" name="email" class="form-input" placeholder="you@example.com" required>
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="contact-phone" class="form-label">Phone</label>
+                  <input type="tel" id="contact-phone" name="phone" class="form-input" placeholder="+91 99999 00000" required>
+                </div>
+                <div class="form-group">
+                  <label for="contact-subject" class="form-label">Subject</label>
+                  <input type="text" id="contact-subject" name="subject" class="form-input" placeholder="Collection inquiry" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message" class="form-label">Message</label>
+                <textarea id="contact-message" name="message" rows="4" class="form-input" placeholder="Write your message..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">Send Demo Message</button>
+              <p class="form-feedback" id="contact-feedback" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Section 12 – Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="brand-logo footer-logo">E-commerce</a>
+          <p class="footer-description">
+            A modern fictional fashion boutique showcasing curated men's wear, women's wear, ethnic ensembles, western edits, and accessories for portfolio demonstration.
+          </p>
+          <div class="social-links" aria-label="Social media placeholders">
+            <a href="#contact" class="social-link" aria-label="Instagram placeholder" data-demo-social="Instagram">IG</a>
+            <a href="#contact" class="social-link" aria-label="Pinterest placeholder" data-demo-social="Pinterest">PI</a>
+            <a href="#contact" class="social-link" aria-label="Facebook placeholder" data-demo-social="Facebook">FB</a>
+            <a href="#contact" class="social-link" aria-label="YouTube placeholder" data-demo-social="YouTube">YT</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#collections">Collections</a></li>
+            <li><a href="#trending">Trending Now</a></li>
+            <li><a href="#new-arrivals">New Arrivals</a></li>
+            <li><a href="#best-sellers">Best Sellers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Men's Collection</h3>
+          <ul class="footer-links">
+            <li><a href="#trending" data-filter-category="Men's Clothing">All Men's Wear</a></li>
+            <li><a href="#trending" data-filter-category="Men's Clothing" data-search-term="Shirt">Classic Shirts</a></li>
+            <li><a href="#trending" data-filter-category="Casual Wear" data-search-term="T-Shirt">Casual T-Shirts</a></li>
+            <li><a href="#trending" data-filter-category="Men's Clothing" data-search-term="Denim">Denim Jeans</a></li>
+            <li><a href="#trending" data-filter-category="Western Wear">Jackets &amp; Blazers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Women's Collection</h3>
+          <ul class="footer-links">
+            <li><a href="#trending" data-filter-category="Women's Clothing">All Women's Wear</a></li>
+            <li><a href="#trending" data-filter-category="Women's Clothing" data-search-term="Dress">Floral &amp; Midi Dresses</a></li>
+            <li><a href="#trending" data-filter-category="Casual Wear" data-search-term="Top">Casual Tops</a></li>
+            <li><a href="#trending" data-filter-category="Ethnic Wear">Ethnic &amp; Traditional</a></li>
+            <li><a href="#trending" data-filter-category="Accessories">Totes &amp; Accessories</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Customer Support</h3>
+          <ul class="footer-links">
+            <li><a href="#faq">Frequently Asked Questions</a></li>
+            <li><a href="#contact">Contact Form (Demo)</a></li>
+            <li><a href="tel:+919999900000">+91 99999 00000</a></li>
+            <li><a href="mailto:support@ecommerce.example">support@ecommerce.example</a></li>
+            <li><span class="footer-address">Plot 00, Demo Fashion Avenue, Hyderabad, India.</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 E-commerce. All Rights Reserved.</p>
+        <p class="footer-demo-tag">Portfolio &amp; Presentation Demo Store &bull; Fictional Products &amp; Pricing</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shopping Cart Slide-over Sidebar -->
+  <div class="drawer-backdrop" id="cart-backdrop" hidden></div>
+  <aside
+    class="side-drawer"
+    id="cart-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="cart-drawer-title"
+    aria-hidden="true"
+  >
+    <div class="side-drawer-header">
+      <h2 id="cart-drawer-title" class="drawer-title">Shopping Cart</h2>
+      <button type="button" class="icon-btn" id="cart-close-btn" aria-label="Close shopping cart">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="side-drawer-body" id="cart-items-container"></div>
+
+    <div class="side-drawer-footer" id="cart-footer" hidden>
+      <div class="cart-summary-lines">
+        <div class="summary-line">
+          <span>Items (<span id="cart-summary-qty">0</span>)</span>
+          <span id="cart-subtotal">&#8377;0</span>
+        </div>
+        <div class="summary-line">
+          <span>Demo Delivery</span>
+          <span>Complimentary</span>
+        </div>
+        <div class="summary-line summary-total">
+          <span>Total</span>
+          <span id="cart-total">&#8377;0</span>
+        </div>
+      </div>
+      <div class="drawer-footer-actions">
+        <button type="button" class="btn btn-primary btn-full" id="open-checkout-btn">
+          Proceed to Demo Checkout
+        </button>
+        <button type="button" class="btn btn-secondary btn-full" id="clear-cart-btn">
+          Clear Cart
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Wishlist Slide-over Sidebar -->
+  <div class="drawer-backdrop" id="wishlist-backdrop" hidden></div>
+  <aside
+    class="side-drawer"
+    id="wishlist-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="wishlist-drawer-title"
+    aria-hidden="true"
+  >
+    <div class="side-drawer-header">
+      <h2 id="wishlist-drawer-title" class="drawer-title">Saved Wishlist</h2>
+      <button type="button" class="icon-btn" id="wishlist-close-btn" aria-label="Close wishlist">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="side-drawer-body" id="wishlist-items-container"></div>
+  </aside>
+
+  <!-- Product Quick-View Modal -->
+  <div class="modal-backdrop" id="quick-view-backdrop" hidden>
+    <div
+      class="modal-dialog modal-quick-view"
+      id="quick-view-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="quick-view-title"
+    >
+      <button type="button" class="icon-btn modal-close-btn" id="quick-view-close" aria-label="Close quick view">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+      </button>
+      <div class="quick-view-content" id="quick-view-content"></div>
+    </div>
+  </div>
+
+  <!-- Demo Checkout Modal -->
+  <div class="modal-backdrop" id="checkout-backdrop" hidden>
+    <div
+      class="modal-dialog modal-checkout"
+      id="checkout-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="checkout-title"
+    >
+      <button type="button" class="icon-btn modal-close-btn" id="checkout-close" aria-label="Close demo checkout">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+      </button>
+
+      <div class="checkout-header">
+        <span class="eyebrow">Portfolio Demonstration Only</span>
+        <h2 id="checkout-title" class="modal-title">Demo Checkout</h2>
+        <p class="demo-notice">
+          No real payment gateway is connected and no actual order is created. All checkout data remains inside this browser session.
+        </p>
+      </div>
+
+      <div class="checkout-body" id="checkout-body">
+        <form id="checkout-form" class="checkout-form" novalidate>
+          <div class="form-group">
+            <label for="checkout-name" class="form-label">Customer Name</label>
+            <input type="text" id="checkout-name" name="customerName" class="form-input" placeholder="Fictional Demo Customer" required>
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="checkout-email" class="form-label">Email</label>
+              <input type="email" id="checkout-email" name="customerEmail" class="form-input" placeholder="demo.shopper@ecommerce.example" required>
+            </div>
+            <div class="form-group">
+              <label for="checkout-phone" class="form-label">Phone</label>
+              <input type="tel" id="checkout-phone" name="customerPhone" class="form-input" placeholder="+91 99999 00000" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="checkout-address" class="form-label">Delivery Address</label>
+            <textarea id="checkout-address" name="deliveryAddress" rows="3" class="form-input" placeholder="Plot 00, Demo Fashion Avenue, Hyderabad, India" required></textarea>
+          </div>
+
+          <div class="checkout-order-summary" id="checkout-order-summary"></div>
+
+          <p class="form-feedback" id="checkout-feedback" role="status" aria-live="polite"></p>
+          <button type="submit" class="btn btn-primary btn-full">Confirm Demo Order</button>
+        </form>
+      </div>
+
+      <div class="checkout-confirmation" id="checkout-confirmation" hidden></div>
+    </div>
+  </div>
+
+  <!-- Demo Account Modal -->
+  <div class="modal-backdrop" id="account-backdrop" hidden>
+    <div
+      class="modal-dialog modal-account"
+      id="account-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="account-title"
+    >
+      <button type="button" class="icon-btn modal-close-btn" id="account-close" aria-label="Close demo account">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+      </button>
+
+      <span class="eyebrow">Demo Interface</span>
+      <h2 id="account-title" class="modal-title">Guest Account Preview</h2>
+      <p class="demo-notice">
+        This account panel is a static front-end demonstration for portfolio presentation. No login credentials or personal data are stored.
+      </p>
+
+      <div class="account-profile-card">
+        <div class="account-avatar" aria-hidden="true">EC</div>
+        <div>
+          <p class="account-name">Demo Boutique Shopper</p>
+          <p class="account-email">guest@ecommerce.example</p>
+        </div>
+      </div>
+
+      <div class="account-stats">
+        <div class="account-stat">
+          <span class="stat-num" id="account-cart-count">0</span>
+          <span class="stat-label">Items in Cart</span>
+        </div>
+        <div class="account-stat">
+          <span class="stat-num" id="account-wishlist-count">0</span>
+          <span class="stat-label">Wishlist Picks</span>
+        </div>
+      </div>
+
+      <div class="account-actions">
+        <button type="button" class="btn btn-outline btn-full" id="account-view-wishlist">Open Wishlist</button>
+        <button type="button" class="btn btn-primary btn-full" id="account-view-cart">Open Shopping Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
